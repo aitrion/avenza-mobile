@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# AVENZA mobile workspace. Package-level .gitignore files (apps/customer,
+# packages/avenza_core, android/, ios/) add platform-specific rules.
+# ---------------------------------------------------------------------------
+
+# FVM: the pinned version lives in .fvmrc (committed); .fvm/ is a local cache
+# with symlinks into the SDK.
+.fvm/
+
+# Dart / Flutter
+.dart_tool/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+*.log
+
+# Local configuration (LAN IPs, personal overrides). Never commit.
+**/config/*.local.json
+.env
+.env.*
+
+# Secrets and signing material. Never commit.
+**/google-services.json
+**/GoogleService-Info.plist
+**/key.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+
+# IDEs: share only the VS Code launch/settings files.
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS
+.DS_Store
