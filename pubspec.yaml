@@ -1,0 +1,13 @@
+name: avenza_mobile_workspace
+description: Pub workspace root for the AVENZA Flutter apps and shared packages.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - packages/avenza_core
+  - apps/customer
+
+dev_dependencies:
+  very_good_analysis: ^11.1.0

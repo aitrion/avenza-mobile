@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "customer: dev (iOS simulator / adb reverse)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "apps/customer",
+      "program": "lib/main.dart",
+      "toolArgs": ["--dart-define-from-file=config/dev.json"]
+    },
+    {
+      "name": "customer: dev (Android emulator)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "apps/customer",
+      "program": "lib/main.dart",
+      "toolArgs": ["--dart-define-from-file=config/dev.android.json"]
+    },
+    {
+      "name": "customer: dev (device on LAN)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "apps/customer",
+      "program": "lib/main.dart",
+      "toolArgs": ["--dart-define-from-file=config/dev.local.json"]
+    }
+  ]
+}
